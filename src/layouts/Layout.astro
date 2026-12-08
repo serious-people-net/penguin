@@ -10,6 +10,7 @@ const {
 	title = "Why Daddy's Law Firm Works with the Nice Oil Men",
 	description = "A children's book about the complexities of contract law. On a chilly winter night, a little penguin dared to wonder: if daddy loves me, why does his law firm facilitate fossil fuel expansion?",
 } = Astro.props;
+const baseUrl = import.meta.env.BASE_URL;
 ---
 
 <!doctype html>
@@ -21,12 +22,12 @@ const {
 		<meta property="og:title" content={title} />
 		<meta
 			property="og:image"
-			content={`${import.meta.env.BASE_URL}WhyDaddysLawFirmworkswiththeNiceOilMen.jpg`}
+			content={`${baseUrl}/WhyDaddysLawFirmworkswiththeNiceOilMen.jpg`}
 		/>
 		<link
 			rel="icon"
 			type="image/png"
-			href={`${import.meta.env.BASE_URL}favicon.png`}
+			href={`${baseUrl}/favicon.png`}
 		/>
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>

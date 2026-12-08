@@ -1,0 +1,98 @@
+---
+import { Image } from "astro:assets";
+import Layout from "../layouts/Layout.astro";
+import iconLogo from "../assets/SP-icon-logo.png";
+import bookCover from "../assets/book/why-daddys-law-firm-works-with-the-nice-oil-men-01.jpg";
+import blueBg from "../assets/illos/plain-blue-background.jpg";
+
+const title = "Why Daddy's Law Firm Works with the Nice Oil Men";
+const homeUrl = `${import.meta.env.BASE_URL}/`;
+const shopUrl = "https://www.thegreatbritishbookshop.co.uk/products/why-daddys-law-firm-works-with-the-nice-oil-men";
+
+const details = [
+	{ label: "Publisher", value: "Serious People Publishing" },
+	{ label: "Language", value: "English" },
+	{ label: "Format", value: "SADDLE STITCH" },
+	{ label: "Published Date", value: "2026-12-08" },
+	{ label: "ISBN", value: "9781036940645" },
+	{ label: "Dimensions", value: "21 x 21 x 0 cm" },
+	{ label: "Page Count", value: "28" },
+];
+---
+
+<Layout title={`Buy ${title}`}>
+	<div class="min-h-screen bg-offwhite text-grey">
+		<header class="border-b border-teal/15">
+			<div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+				<a href="https://seriouspeople.co">
+					<Image src={iconLogo} alt="Serious People" width={80} height={80} class="size-10 object-contain" />
+				</a>
+				<a href={homeUrl} class="text-teal-dark underline underline-offset-4">Back to the Book</a>
+			</div>
+		</header>
+
+		<main class="mx-auto max-w-6xl px-6 py-8 md:py-14">
+			<div class="grid gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:items-start md:gap-12">
+				<div class="relative isolate flex justify-center overflow-hidden rounded-md bg-blue p-7 sm:p-12">
+					<Image src={blueBg} alt="" class="absolute inset-0 -z-10 size-full object-cover" loading="eager" />
+					<Image
+						src={bookCover}
+						alt={`${title} book cover`}
+						width={720}
+						class="h-auto w-full max-w-[390px] rounded-sm shadow-[0_16px_36px_rgba(0,0,0,0.22)]"
+						loading="eager"
+					/>
+				</div>
+
+				<div class="md:pt-3">
+					<h1 class="text-4xl leading-tight text-teal-dark lg:text-5xl">{title}</h1>
+					<p class="mt-4 text-2xl text-teal-dark">£10.99</p>
+					<a
+						href={shopUrl}
+						class="mt-5 inline-block rounded bg-teal-dark px-8 py-3.5 text-lg text-white transition-colors hover:bg-teal"
+					>Buy the Book <span aria-hidden="true">↗</span><span class="sr-only"> at The Great British Book Shop</span></a>
+
+					<div class="mt-7 space-y-3 border-t border-teal/20 pt-5 leading-relaxed italic">
+						<p>Profits from your purchase will be used to support RAFT’s Cooler Schools campaign to help UK schools beat the heat. Funds raised will go towards <a href="https://www.retrofitaction.org.uk/coolerschools" class="text-teal-dark underline underline-offset-2">this</a> and future crowdfunders.</p>
+						<p>RAFT is <a href="https://www.retrofitaction.org.uk/" class="text-teal-dark underline underline-offset-2">Retrofit Action for Tomorrow.</a> RAFT’s mission is to respond to the climate emergency by accelerating energy and emissions reductions, resource efficiency and climate resilience in schools and communities.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="mt-10 grid gap-9 border-t border-teal/20 pt-7 md:mt-14 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] md:gap-12 md:pt-9">
+				<section aria-labelledby="description">
+					<h2 id="description" class="mb-4 text-3xl text-teal-dark">Description</h2>
+					<div class="max-w-prose space-y-4 leading-relaxed">
+						<p>In 2025, the International Court of Justice ruled that countries have a legal duty to protect the climate and prevent harm to future generations, including fossil fuel expansion. This includes regulating the private sector.</p>
+						<p>Between 2021 and 2025, UK law firms or firms with a significant UK presence facilitated $705.94 billion in fossil fuel transactions.</p>
+						<p>The world already has enough approved fossil fuel projects to push past 1.5°C of warming. Each 0.1°C beyond that increases:</p>
+						<ul class="list-disc space-y-1 pl-5">
+							<li>Deadly heat waves and crop failures.</li>
+							<li>Mass displacement and climate refugees.</li>
+							<li>Wildfires, flooding and storms.</li>
+						</ul>
+						<p>Too much? Then your kids will love 'Why Daddy's Law Firm works with the Nice Oil Men.'</p>
+					</div>
+				</section>
+
+				<section aria-labelledby="details">
+					<h2 id="details" class="mb-3 text-3xl text-teal-dark">Details</h2>
+					<dl class="divide-y divide-teal/15">
+						{details.map(({ label, value }) => (
+							<div class="grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-3 py-2.5">
+								<dt class="text-teal-dark">{label}</dt>
+								<dd>{value}</dd>
+							</div>
+						))}
+					</dl>
+					<h3 class="mt-6 text-xl text-teal-dark">Contributors</h3>
+					<dl class="mt-2">
+						<dt class="text-teal-dark">By author</dt>
+						<dd>Oli Frost</dd>
+						<dd>Ellen McGahey</dd>
+					</dl>
+				</section>
+			</div>
+		</main>
+	</div>
+</Layout>
