@@ -320,10 +320,19 @@ const lawyerActions = [
 	<!-- Buy Section -->
 	<section id="buy" class="bg-offwhite py-20 px-6 text-center" aria-labelledby="buy-heading">
 		<div class="max-w-[520px] mx-auto">
-			<h2 id="buy-heading" class="text-[2.5rem] font-normal mb-2 text-teal">
+			<h2 id="buy-heading" class="text-[2.5rem] font-normal mb-8 text-teal">
 				Buy the Book
 			</h2>
-			<p class="text-[1.2rem] text-grey mb-8">£10.99</p>
+			<div class="mx-auto mb-8 max-w-[320px]">
+				<Image
+					src={bookCover}
+					alt="Why Daddy's Law Firm Works with the Nice Oil Men"
+					width={640}
+					quality="high"
+					class="w-full h-auto rounded-[6px] shadow-[0_16px_48px_rgba(0,0,0,0.2)]"
+				/>
+			</div>
+			<p class="text-[1.2rem] text-grey mb-4">£10.99</p>
 			<a
 				href={buyUrl}
 				class="mb-8 inline-block px-10 py-[0.85rem] text-[1.05rem] font-[powell] rounded border-none bg-teal text-white cursor-pointer transition-colors duration-200 hover:bg-teal-dark"
