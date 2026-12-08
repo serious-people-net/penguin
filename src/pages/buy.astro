@@ -21,18 +21,18 @@ const details = [
 ---
 
 <Layout title={`Buy ${title}`}>
-	<div class="min-h-screen bg-offwhite text-grey">
-		<header class="border-b border-teal-dark/20 bg-blue">
+	<div class="relative min-h-screen bg-offwhite text-grey">
+		<header class="absolute inset-x-0 top-0 z-10 text-[#173e49]">
 			<div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
 				<a href="https://seriouspeople.co">
 					<Image src={iconLogo} alt="Serious People" width={80} height={80} class="size-10 object-contain" />
 				</a>
-				<a href={homeUrl} class="text-teal-dark underline underline-offset-4">Back to the Book</a>
+				<a href={homeUrl} class="underline underline-offset-4">Back to the Book</a>
 			</div>
 		</header>
 
 		<main>
-			<div class="relative isolate overflow-hidden bg-blue text-[#173e49]">
+			<div class="relative isolate overflow-hidden bg-blue pt-[4.5rem] text-[#173e49]">
 				<Image src={blueBg} alt="" class="absolute inset-0 -z-20 size-full object-cover" loading="eager" />
 				<div class="absolute inset-0 -z-10 bg-blue/35"></div>
 				<div class="mx-auto grid max-w-6xl gap-8 px-6 py-9 md:grid-cols-2 md:items-center md:gap-12 md:py-16">

@@ -317,61 +317,32 @@ const lawyerActions = [
 		</div>
 	</section>
 
-	<!-- CTA Section -->
-	<section class="bg-offwhite py-20 px-6 text-center">
-		<div class="max-w-[520px] mx-auto">
-			<h2 class="text-[2.5rem] font-normal mb-2 text-teal">
-				Limited Print Run
-			</h2>
-			<p class="text-[1.2rem] text-grey mb-8">
-				Order your <span class="whitespace-nowrap">free copy</span> today.
-			</p>
-			<form action="https://submit-form.com/p6ynEPuSc" class="mb-8">
-				<div class="flex flex-col sm:flex-row gap-3 mb-4">
-					<input
-						type="text"
-						id="name"
-						name="name"
-						placeholder="Your name"
-						required
-						class="flex-1 px-4 py-[0.85rem] font-[powell] text-base border-2 border-blue rounded bg-white text-grey outline-none transition-colors duration-200 placeholder:text-grey/50 focus:border-teal"
-					/>
-					<input
-						type="email"
-						id="email"
-						name="email"
-						placeholder="Your email"
-						required
-						class="flex-1 px-4 py-[0.85rem] font-[powell] text-base border-2 border-blue rounded bg-white text-grey outline-none transition-colors duration-200 placeholder:text-grey/50 focus:border-teal"
-					/>
-				</div>
-				<textarea
-					id="message"
-					name="message"
-					placeholder="Message (optional)"
-					class="w-full px-4 py-[0.85rem] font-[powell] text-base border-2 border-blue rounded bg-white text-grey outline-none transition-colors duration-200 mb-4 min-h-[120px] resize-y placeholder:text-grey/50 focus:border-teal"
-				></textarea>
-				<div class="flex flex-wrap justify-center gap-3">
-					<button
-						type="submit"
-						class="px-10 py-[0.85rem] text-[1.05rem] font-[powell] rounded border-none bg-teal text-white cursor-pointer transition-colors duration-200 hover:bg-teal-dark"
-						>Request a Copy</button
-					>
-					<a
-						href={buyUrl}
-						class="px-8 py-[0.85rem] text-[1.05rem] font-[powell] rounded bg-white text-teal ring-1 ring-inset ring-teal no-underline transition-colors duration-200 hover:bg-blue/25"
-						>Buy the Book</a
-					>
-				</div>
-			</form>
-			<p class="text-base text-grey/70 italic m-0">
-				Please forward to the lawyer in your life.
-			</p>
+	<!-- Buy Section -->
+	<section id="buy" class="border-b border-teal/15 bg-white px-6 py-12 sm:py-16" aria-labelledby="buy-heading">
+		<div class="mx-auto flex max-w-3xl flex-col items-center gap-7 text-center sm:flex-row sm:justify-center sm:gap-10 sm:text-left">
+			<Image
+				src={bookCover}
+				alt="Why Daddy's Law Firm Works with the Nice Oil Men"
+				width={320}
+				class="size-32 rounded-sm shadow-md sm:size-40"
+			/>
+			<div>
+				<h2 id="buy-heading" class="text-3xl text-teal-dark sm:text-4xl">Buy the Book</h2>
+				<p class="mt-2 text-xl text-teal-dark">£10.99</p>
+				<a
+					href={buyUrl}
+					class="mt-4 inline-block rounded bg-teal-dark px-8 py-[0.85rem] text-[1.05rem] text-white transition-colors duration-200 hover:bg-[#173e49]"
+					>Buy a Copy</a
+				>
+			</div>
 		</div>
 	</section>
 
 	<!-- Footer -->
 	<footer class="bg-offwhite py-10 px-6 text-center text-grey text-[0.95rem]">
+		<p class="mb-4 text-base text-grey/70 italic">
+			Please forward to the lawyer in your life.
+		</p>
 		<p class="my-1">
 			Made by <a
 				href="https://seriouspeople.co"
