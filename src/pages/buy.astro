@@ -22,7 +22,7 @@ const details = [
 
 <Layout title={`Buy ${title}`}>
 	<div class="min-h-screen bg-offwhite text-grey">
-		<header class="border-b border-teal/15">
+		<header class="border-b border-teal-dark/20 bg-blue">
 			<div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
 				<a href="https://seriouspeople.co">
 					<Image src={iconLogo} alt="Serious People" width={80} height={80} class="size-10 object-contain" />
@@ -31,35 +31,36 @@ const details = [
 			</div>
 		</header>
 
-		<main class="mx-auto max-w-6xl px-6 py-8 md:py-14">
-			<div class="grid gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:items-start md:gap-12">
-				<div class="relative isolate flex justify-center overflow-hidden rounded-md bg-blue p-7 sm:p-12">
-					<Image src={blueBg} alt="" class="absolute inset-0 -z-10 size-full object-cover" loading="eager" />
+		<main>
+			<div class="relative isolate overflow-hidden bg-blue text-[#173e49]">
+				<Image src={blueBg} alt="" class="absolute inset-0 -z-20 size-full object-cover" loading="eager" />
+				<div class="absolute inset-0 -z-10 bg-blue/35"></div>
+				<div class="mx-auto grid max-w-6xl gap-8 px-6 py-9 md:grid-cols-2 md:items-center md:gap-12 md:py-16">
 					<Image
 						src={bookCover}
 						alt={`${title} book cover`}
 						width={720}
-						class="h-auto w-full max-w-[390px] rounded-sm shadow-[0_16px_36px_rgba(0,0,0,0.22)]"
+						class="mx-auto h-auto w-full max-w-[320px] rounded-sm shadow-[0_16px_36px_rgba(0,0,0,0.22)] md:max-w-[420px]"
 						loading="eager"
 					/>
-				</div>
 
-				<div class="md:pt-3">
-					<h1 class="text-4xl leading-tight text-teal-dark lg:text-5xl">{title}</h1>
-					<p class="mt-4 text-2xl text-teal-dark">£10.99</p>
-					<a
-						href={shopUrl}
-						class="mt-5 inline-block rounded bg-teal-dark px-8 py-3.5 text-lg text-white transition-colors hover:bg-teal"
-					>Buy the Book <span aria-hidden="true">↗</span><span class="sr-only"> at The Great British Book Shop</span></a>
+					<div>
+						<h1 class="text-balance text-4xl leading-tight lg:text-5xl">{title}</h1>
+						<p class="mt-4 text-2xl">£10.99</p>
+						<a
+							href={shopUrl}
+							class="mt-5 inline-block rounded bg-teal-dark px-8 py-3.5 text-lg text-white transition-colors hover:bg-[#173e49]"
+						>Buy the Book <span aria-hidden="true">↗</span><span class="sr-only"> at The Great British Book Shop</span></a>
 
-					<div class="mt-7 space-y-3 border-t border-teal/20 pt-5 leading-relaxed italic">
-						<p>Profits from your purchase will be used to support RAFT’s Cooler Schools campaign to help UK schools beat the heat. Funds raised will go towards <a href="https://www.retrofitaction.org.uk/coolerschools" class="text-teal-dark underline underline-offset-2">this</a> and future crowdfunders.</p>
-						<p>RAFT is <a href="https://www.retrofitaction.org.uk/" class="text-teal-dark underline underline-offset-2">Retrofit Action for Tomorrow.</a> RAFT’s mission is to respond to the climate emergency by accelerating energy and emissions reductions, resource efficiency and climate resilience in schools and communities.</p>
+						<div class="mt-7 space-y-3 border-t border-current/25 pt-5 leading-relaxed italic">
+							<p>Profits from your purchase will be used to support RAFT’s Cooler Schools campaign to help UK schools beat the heat. Funds raised will go towards <a href="https://www.retrofitaction.org.uk/coolerschools" class="underline underline-offset-2">this</a> and future crowdfunders.</p>
+							<p>RAFT is <a href="https://www.retrofitaction.org.uk/" class="underline underline-offset-2">Retrofit Action for Tomorrow.</a> RAFT’s mission is to respond to the climate emergency by accelerating energy and emissions reductions, resource efficiency and climate resilience in schools and communities.</p>
+						</div>
 					</div>
 				</div>
 			</div>
 
-			<div class="mt-10 grid gap-9 border-t border-teal/20 pt-7 md:mt-14 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] md:gap-12 md:pt-9">
+			<div class="mx-auto grid max-w-6xl gap-9 px-6 py-9 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] md:gap-12 md:py-14">
 				<section aria-labelledby="description">
 					<h2 id="description" class="mb-4 text-3xl text-teal-dark">Description</h2>
 					<div class="max-w-prose space-y-4 leading-relaxed">
