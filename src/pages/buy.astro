@@ -34,7 +34,7 @@ const details = [
 		<main>
 			<div class="relative isolate overflow-hidden bg-blue pt-[4.5rem] text-white">
 				<Image src={blueBg} alt="" class="absolute inset-0 -z-10 size-full object-cover" loading="eager" />
-				<div class="mx-auto grid max-w-6xl gap-8 px-6 py-9 md:grid-cols-2 md:items-center md:gap-12 md:py-16">
+				<div class="mx-auto grid max-w-6xl gap-8 px-6 py-9 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:items-center md:gap-12 md:py-16">
 					<Image
 						src={bookCover}
 						alt={`${title} book cover`}
@@ -44,7 +44,7 @@ const details = [
 					/>
 
 					<div>
-						<h1 class="text-balance text-4xl leading-tight lg:text-5xl">{title}</h1>
+						<h1 class="text-4xl leading-tight lg:text-5xl">{title}</h1>
 						<p class="mt-4 text-2xl">£10.99</p>
 						<a
 							href={shopUrl}
