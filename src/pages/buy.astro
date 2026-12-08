@@ -1,7 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import Layout from "../layouts/Layout.astro";
-import iconLogo from "../assets/SP-icon-logo.png";
+import iconLogo from "../assets/SP-icon-logo-white.png";
 import bookCover from "../assets/book/why-daddys-law-firm-works-with-the-nice-oil-men-01.jpg";
 import blueBg from "../assets/illos/plain-blue-background.jpg";
 
@@ -22,7 +22,7 @@ const details = [
 
 <Layout title={`Buy ${title}`}>
 	<div class="relative min-h-screen bg-offwhite text-grey">
-		<header class="absolute inset-x-0 top-0 z-10 text-[#173e49]">
+		<header class="absolute inset-x-0 top-0 z-10 text-white">
 			<div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
 				<a href="https://seriouspeople.co">
 					<Image src={iconLogo} alt="Serious People" width={80} height={80} class="size-10 object-contain" />
@@ -32,15 +32,14 @@ const details = [
 		</header>
 
 		<main>
-			<div class="relative isolate overflow-hidden bg-blue pt-[4.5rem] text-[#173e49]">
-				<Image src={blueBg} alt="" class="absolute inset-0 -z-20 size-full object-cover" loading="eager" />
-				<div class="absolute inset-0 -z-10 bg-blue/35"></div>
+			<div class="relative isolate overflow-hidden bg-blue pt-[4.5rem] text-white">
+				<Image src={blueBg} alt="" class="absolute inset-0 -z-10 size-full object-cover" loading="eager" />
 				<div class="mx-auto grid max-w-6xl gap-8 px-6 py-9 md:grid-cols-2 md:items-center md:gap-12 md:py-16">
 					<Image
 						src={bookCover}
 						alt={`${title} book cover`}
 						width={720}
-						class="mx-auto h-auto w-full max-w-[320px] rounded-sm shadow-[0_16px_36px_rgba(0,0,0,0.22)] md:max-w-[420px]"
+						class="mx-auto h-auto w-full max-w-[320px] rounded-[6px] shadow-[0_16px_48px_rgba(0,0,0,0.2)] md:max-w-[380px]"
 						loading="eager"
 					/>
 
@@ -49,10 +48,10 @@ const details = [
 						<p class="mt-4 text-2xl">£10.99</p>
 						<a
 							href={shopUrl}
-							class="mt-5 inline-block rounded bg-teal-dark px-8 py-3.5 text-lg text-white transition-colors hover:bg-[#173e49]"
-						>Buy the Book <span aria-hidden="true">↗</span><span class="sr-only"> at The Great British Book Shop</span></a>
+							class="mt-5 inline-block px-8 py-[0.85rem] text-[1.05rem] font-[powell] rounded bg-white text-teal no-underline transition-all duration-200 hover:bg-offwhite"
+						>Buy the Book<span class="sr-only"> at The Great British Book Shop</span></a>
 
-						<div class="mt-7 space-y-3 border-t border-current/25 pt-5 leading-relaxed italic">
+						<div class="mt-8 space-y-3 leading-relaxed italic">
 							<p>Profits from your purchase will be used to support RAFT’s Cooler Schools campaign to help UK schools beat the heat. Funds raised will go towards <a href="https://www.retrofitaction.org.uk/coolerschools" class="underline underline-offset-2">this</a> and future crowdfunders.</p>
 							<p>RAFT is <a href="https://www.retrofitaction.org.uk/" class="underline underline-offset-2">Retrofit Action for Tomorrow.</a> RAFT’s mission is to respond to the climate emergency by accelerating energy and emissions reductions, resource efficiency and climate resilience in schools and communities.</p>
 						</div>
@@ -62,7 +61,7 @@ const details = [
 
 			<div class="mx-auto grid max-w-6xl gap-9 px-6 py-9 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] md:gap-12 md:py-14">
 				<section aria-labelledby="description">
-					<h2 id="description" class="mb-4 text-3xl text-teal-dark">Description</h2>
+					<h2 id="description" class="mb-4 text-[2.5rem] font-normal text-teal">Description</h2>
 					<div class="max-w-prose space-y-4 leading-relaxed">
 						<p>In 2025, the International Court of Justice ruled that countries have a legal duty to protect the climate and prevent harm to future generations, including fossil fuel expansion. This includes regulating the private sector.</p>
 						<p>Between 2021 and 2025, UK law firms or firms with a significant UK presence facilitated $705.94 billion in fossil fuel transactions.</p>
@@ -77,18 +76,18 @@ const details = [
 				</section>
 
 				<section aria-labelledby="details">
-					<h2 id="details" class="mb-3 text-3xl text-teal-dark">Details</h2>
-					<dl class="divide-y divide-teal/15">
+					<h2 id="details" class="mb-4 text-[2.5rem] font-normal text-teal">Details</h2>
+					<dl>
 						{details.map(({ label, value }) => (
-							<div class="grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-3 py-2.5">
-								<dt class="text-teal-dark">{label}</dt>
+							<div class="grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-3 py-1">
+								<dt>{label}</dt>
 								<dd>{value}</dd>
 							</div>
 						))}
 					</dl>
-					<h3 class="mt-6 text-xl text-teal-dark">Contributors</h3>
+					<h3 class="mt-6 text-[1.35rem] font-normal">Contributors</h3>
 					<dl class="mt-2">
-						<dt class="text-teal-dark">By author</dt>
+						<dt>By author</dt>
 						<dd>Oli Frost</dd>
 						<dd>Ellen McGahey</dd>
 					</dl>
